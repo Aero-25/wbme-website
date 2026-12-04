@@ -3,6 +3,10 @@
 # real file gets 404.html, which links to every page.
 # Add exact old URLs here as they turn up (Search Console > Pages > Not found).
 
+# Google Search Console verification file must answer 200 at its exact
+# .html address (Pages would otherwise 308 it to the clean URL).
+/google40de1acf5fb477d3.html   /google40de1acf5fb477d3   200
+
 # The old website's own page files (still listed in Google/Bing) -> new
 # clean addresses. Pages would 308 these anyway; 301 is the clearer
 # "moved for good" signal for search engines.
